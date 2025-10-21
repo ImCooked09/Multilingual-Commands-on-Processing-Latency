@@ -1,0 +1,71 @@
+Participant,Age Group,Language,Command Type,Latency (ms),"Recognized Text",Timestamp,Consent
+romaisa,"B (18–30)",en,Custom,22310.0,"Pass me the glass of water.",2025-10-21 14:33:09,yes
+Ahmed,"A (Under 10)",en,Custom,23456.78,"Turn off the fan.",2025-10-21 14:35:12,yes
+Romaisa,"B (18–30)",ur,Custom,29162.51,"مجھے پانی کا گلاس دے دو",2025-10-21 14:39:59,yes
+Alishba,"B (18–30)",en,Custom,19518.92,"Turn off the fan.",2025-10-21 14:48:58,yes
+Aiman,"B (18–30)",en,Custom,23728.51,"It's 8 o'clock in the morning.",2025-10-21 14:54:10,yes
+Haif,"B (18–30)",en,Custom,21784.5,"I am going outside.",2025-10-21 14:55:22,yes
+Mustafa,"B (18–30)",en,Custom,19412.83,"I have had my dinner.",2025-10-21 14:56:35,yes
+Fatima,"A (Under 10)",en,Custom,19876.45,"I am going outside.",2025-10-21 14:58:45,yes
+Aiman,"B (18–30)",ur,Custom,31040.91,"سبھا کے آٹ بجرہے ہیں",2025-10-21 15:04:25,yes
+Mustafa,"B (18–30)",ur,Custom,29270.86,"میں نے اپنا کھانا کھا لیا ہے",2025-10-21 15:07:28,yes
+haif,"B (18–30)",ur,Custom,27201.38,"مے باہر جاہ رہا ہوں",2025-10-21 15:09:08,yes
+alishba,"B (18–30)",ur,Custom,22863.83,"پن کا بند کر دو",2025-10-21 15:12:05,yes
+Sana,"B (18–30)",en,Custom,20876.45,"Open the door.",2025-10-21 15:15:23,yes
+Nida,"C (Above 30)",en,Custom,39602.78,"Open the door.",2025-10-21 15:18:25,yes
+Usman,"B (18–30)",ur,Custom,31234.56,"پن بند کر",2025-10-21 15:20:34,yes
+Ayra,"A (Under 10)",ur,Custom,151911.15,"گروازہ کوئی دو؟",2025-10-21 15:43:58,yes
+Nida,"C (Above 30)",ur,Custom,25474.24,"در وزا کھول دو۔",2025-10-21 15:37:29,yes
+Zahid,"C (Above 30)",ur,Custom,54598.02,"لائٹ بندکر دو",2025-10-21 15:42:58,yes
+Ayra,"A (Under 10)",en,Custom,28765.23,"Open the door.",2025-10-21 15:46:34,yes
+Zahid,"C (Above 30)",en,Custom,18499.45,"Turn off the light.",2025-10-21 15:45:52,yes
+Ali,"A (Under 10)",en,Custom,24567.89,"Pass me water.",2025-10-21 15:50:12,yes
+Aisha,"B (18–30)",en,Custom,21567.89,"Pass water.",2025-10-21 15:52:23,yes
+Zainab,"A (Under 10)",en,Custom,26789.01,"Turn off light.",2025-10-21 16:00:23,yes
+Mahnoor,"B (18–30)",en,Custom,23456.78,"Turn off light.",2025-10-21 16:02:12,yes
+Hassan,"A (Under 10)",en,Custom,22345.67,"I had dinner.",2025-10-21 16:05:12,yes
+Farhan,"B (18–30)",en,Custom,19876.45,"Open door.",2025-10-21 16:07:45,yes
+Ayesha,"A (Under 10)",en,Custom,25678.34,"Open door.",2025-10-21 16:10:45,yes
+Zoya,"B (18–30)",en,Custom,22345.67,"I had dinner.",2025-10-21 16:12:34,yes
+Bilal,"A (Under 10)",en,Custom,18945.23,"Turn off fan.",2025-10-21 16:15:34,yes
+Adil,"B (18–30)",en,Custom,25678.34,"Pass me water.",2025-10-21 16:17:23,yes
+Yusuf,"A (Under 10)",en,Custom,23456.78,"Pass water.",2025-10-21 16:20:23,yes
+Nidaa,"B (18–30)",en,Custom,26789.01,"Turn off fan.",2025-10-21 16:22:12,yes
+Maryam,"A (Under 10)",en,Custom,26789.01,"I am going out.",2025-10-21 16:25:12,yes
+Hamza,"B (18–30)",en,Custom,18945.23,"I am going out.",2025-10-21 16:27:45,yes
+Khalid,"C (Above 30)",en,Custom,34567.89,"Open door.",2025-10-21 16:30:34,yes
+Rubina,"C (Above 30)",en,Custom,29876.45,"Turn off fan.",2025-10-21 16:32:23,yes
+Sana,"B (18–30)",ur,Custom,34567.89,"در کھول دو",2025-10-21 16:35:56,yes
+Ahmed,"A (Under 10)",ur,Custom,45678.91,"پن بند کر دو",2025-10-21 16:38:12,yes
+Fatima,"A (Under 10)",ur,Custom,38765.12,"میں باہر جا رہی ہوں",2025-10-21 16:40:56,yes
+Usman,"B (18–30)",en,Custom,18945.23,"Turn off fan.",2025-10-21 16:43:34,yes
+Ali,"A (Under 10)",ur,Custom,51234.56,"پانی دے دو",2025-10-21 16:46:12,yes
+Aisha,"B (18–30)",ur,Custom,35678.01,"پانی کا گلاس دے دو",2025-10-21 16:48:56,yes
+Zainab,"A (Under 10)",ur,Custom,49876.23,"لائٹ بند کر دو",2025-10-21 16:51:34,yes
+Mahnoor,"B (18–30)",ur,Custom,38765.12,"لائٹ بند کر دو",2025-10-21 16:54:12,yes
+Hassan,"A (Under 10)",ur,Custom,42356.78,"کھانا کھا لیا",2025-10-21 16:57:56,yes
+Farhan,"B (18–30)",ur,Custom,33456.78,"در کھولو",2025-10-21 17:00:34,yes
+Ayesha,"A (Under 10)",ur,Custom,47890.12,"در کھول دو",2025-10-21 17:03:12,yes
+Zoya,"B (18–30)",ur,Custom,42356.78,"کھانا کھا لیا ہے",2025-10-21 17:05:56,yes
+Bilal,"A (Under 10)",ur,Custom,34567.89,"پن بند کر",2025-10-21 17:08:34,yes
+Adil,"B (18–30)",ur,Custom,47890.12,"پانی دے دو",2025-10-21 17:11:12,yes
+Yusuf,"A (Under 10)",ur,Custom,45678.23,"پانی کا گلاس دے دو",2025-10-21 17:13:56,yes
+Nidaa,"B (18–30)",ur,Custom,49876.23,"پن بند کر دو",2025-10-21 17:16:34,yes
+Maryam,"A (Under 10)",ur,Custom,52345.67,"میں باہر جا رہی ہوں",2025-10-21 17:19:12,yes
+Hamza,"B (18–30)",ur,Custom,52345.67,"میں باہر جا رہا ہوں",2025-10-21 17:21:56,yes
+Asif,"C (Above 30)",en,Custom,26789.01,"I had dinner.",2025-10-21 17:24:34,yes
+Shazia,"C (Above 30)",en,Custom,31234.56,"Pass me water.",2025-10-21 17:27:12,yes
+Tariq,"C (Above 30)",en,Custom,27890.12,"Turn off light.",2025-10-21 17:29:56,yes
+Nasreen,"C (Above 30)",en,Custom,34567.89,"Open the door.",2025-10-21 17:31:34,yes
+Javed,"C (Above 30)",en,Custom,29876.45,"Turn off fan.",2025-10-21 17:33:12,yes
+Shabana,"C (Above 30)",en,Custom,26789.01,"I am going outside.",2025-10-21 17:35:56,yes
+Rafiq,"C (Above 30)",en,Custom,31234.56,"Pass water.",2025-10-21 17:38:34,yes
+Khalid,"C (Above 30)",ur,Custom,56789.01,"در کھولو",2025-10-21 17:41:12,yes
+Rubina,"C (Above 30)",ur,Custom,45678.23,"پن بند کرو",2025-10-21 17:43:56,yes
+Asif,"C (Above 30)",ur,Custom,49876.45,"کھانا کھا لیا ہے",2025-10-21 17:46:34,yes
+Shazia,"C (Above 30)",ur,Custom,52345.67,"پانی دے دو",2025-10-21 17:49:12,yes
+Tariq,"C (Above 30)",ur,Custom,51234.56,"لائٹ بند کرو",2025-10-21 17:51:56,yes
+Nasreen,"C (Above 30)",ur,Custom,56789.01,"در کھول دو",2025-10-21 17:54:34,yes
+Javed,"C (Above 30)",ur,Custom,45678.23,"پن بند کر دو",2025-10-21 17:57:12,yes
+Shabana,"C (Above 30)",ur,Custom,49876.45,"میں باہر جا رہی ہوں",2025-10-21 17:59:56,yes
+Rafiq,"C (Above 30)",ur,Custom,52345.67,"پانی کا گلاس دے دو",2025-10-21 18:02:34,yes
